@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: whitesmoke;
+}
+
+main {
+  max-width: 800px;
+  margin: auto;
+  padding: 16px;
+}
+
+h1, h2, header, .focus {
+  text-align: center;
+  
+}
+
+h1, h2 {
+  color: black;
+}
+
+.focus {
+  background-color: yellow;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+#week {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0;
+  list-style: none;
+  text-align: center;
+}
+
+#week li {
+  background-color: white;
+  border: 2px solid deepskyblue;
+  padding: 8px 12px;
+}
+
+
+#week strong {
+  display: block;
+}
+
+form, .columns section {
+  background-color: white;
+  border: 2px solid deepskyblue;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  font-size: 16px;
+}
+
+button {
+  background-color: white;
+  border-radius: 5px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+form button, .filters .active {
+  color: black;
+}
+
+form button {
+  display: block;
+  margin: auto;
+}
+
+progress {
+  width: 100%;
+}
+
+#stats, .filters {
+  text-align: center;
+}
+
+#list {
+  padding: 0;
+  list-style: none;
+}
+
+#list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-top: 1px solid lightgray;
+}
+
+#list input {
+  width: auto;
+}
+
+#list div {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+#list small {
+  display: block;
+}
+
+#list li.done strong {
+  text-decoration: line-through;
+}
+
+footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 16px;
+}
+
+footer a {
+  color: yellow;
+  margin: 0 8px;
+}
